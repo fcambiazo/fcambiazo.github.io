@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fedor Cambiazo · Artista</title>
+  <meta name="description" content="Portafolio de Fedor Cambiazo, artista.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#inicio">Fedor Cambiazo</a>
+    <nav>
+      <a href="#obra">Obra</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1>Fedor Cambiazo</h1>
+      <!-- SUPUESTO: cambia esta línea por cómo te describes (ej. "pintor", "ilustrador", "músico") -->
+      <p class="tagline">Artista</p>
+      <a class="btn" href="#obra">Ver obra</a>
+    </section>
+
+    <section id="obra">
+      <h2>Obra</h2>
+      <!-- Para agregar una obra: sube la imagen a la carpeta img/ y copia un bloque <figure>.
+           Reemplaza el <div class="placeholder"> por: <img src="img/nombre.jpg" alt="Descripción"> -->
+      <div class="gallery">
+        <figure>
+          <div class="placeholder">Obra 1</div>
+          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
+        </figure>
+        <figure>
+          <div class="placeholder">Obra 2</div>
+          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
+        </figure>
+        <figure>
+          <div class="placeholder">Obra 3</div>
+          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
+        </figure>
+        <figure>
+          <div class="placeholder">Obra 4</div>
+          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
+        </figure>
+        <figure>
+          <div class="placeholder">Obra 5</div>
+          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
+        </figure>
+        <figure>
+          <div class="placeholder">Obra 6</div>
+          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="about">
+      <h2>Sobre mí</h2>
+      <!-- SUPUESTO: texto de ejemplo, reemplázalo por tu biografía -->
+      <p>Aquí va una breve biografía: dónde vives, qué haces, qué te interesa explorar con tu trabajo y cómo llegaste a él.</p>
+      <p>Puedes añadir exposiciones, premios o proyectos destacados.</p>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>Contacto</h2>
+      <p>¿Encargos, colaboraciones o exposiciones? Escríbeme.</p>
+      <!-- SUPUESTO: reemplaza los enlaces por tus datos reales -->
+      <ul class="links">
+        <li><a href="mailto:tu-correo@ejemplo.com">Correo</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Fedor Cambiazo</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
