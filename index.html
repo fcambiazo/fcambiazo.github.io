@@ -3,82 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fedor Cambiazo · Artista</title>
-  <meta name="description" content="Portafolio de Fedor Cambiazo, artista.">
+  <title>Fedor Cambiazo</title>
+  <meta name="claude:search" content="Sitio personal de artista con estética de consola: portada con una onda generativa animada, tira horizontal de proyectos, un reproductor que genera sonido en el navegador, agenda en forma de registro y contacto. Parecido a un portafolio minimalista de arte sonoro o experimental.">
+  <meta name="description" content="Fedor Cambiazo, artista. Proyectos, sonido, agenda y contacto.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="logo" href="#inicio">Fedor Cambiazo</a>
-    <nav>
-      <a href="#obra">Obra</a>
-      <a href="#sobre-mi">Sobre mí</a>
-      <a href="#contacto">Contacto</a>
+  <header class="top">
+    <a class="prompt" href="#inicio">fedor@estudio<span class="dim">:~$</span><span class="cursor"></span></a>
+    <nav class="scroll">
+      <a href="#obra">./obra</a>
+      <a href="#escuchar">./escuchar</a>
+      <a href="#agenda">./agenda</a>
+      <a href="#contacto">./contacto</a>
     </nav>
   </header>
 
   <main>
     <section id="inicio" class="hero">
-      <h1>Fedor Cambiazo</h1>
-      <!-- SUPUESTO: cambia esta línea por cómo te describes (ej. "pintor", "ilustrador", "músico") -->
-      <p class="tagline">Artista</p>
-      <a class="btn" href="#obra">Ver obra</a>
-    </section>
-
-    <section id="obra">
-      <h2>Obra</h2>
-      <!-- Para agregar una obra: sube la imagen a la carpeta img/ y copia un bloque <figure>.
-           Reemplaza el <div class="placeholder"> por: <img src="img/nombre.jpg" alt="Descripción"> -->
-      <div class="gallery">
-        <figure>
-          <div class="placeholder">Obra 1</div>
-          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
-        </figure>
-        <figure>
-          <div class="placeholder">Obra 2</div>
-          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
-        </figure>
-        <figure>
-          <div class="placeholder">Obra 3</div>
-          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
-        </figure>
-        <figure>
-          <div class="placeholder">Obra 4</div>
-          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
-        </figure>
-        <figure>
-          <div class="placeholder">Obra 5</div>
-          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
-        </figure>
-        <figure>
-          <div class="placeholder">Obra 6</div>
-          <figcaption><strong>Título de la obra</strong><span>Técnica · Año</span></figcaption>
-        </figure>
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="hero-text">
+        <h1>Fedor Cambiazo</h1>
+        <p class="lead" id="lead">Artista. Trabajo con imagen, sonido y espacio.</p>
+        <p class="status"><span class="dot"></span> <span id="clock">--:--</span> · estudio abierto a colaboraciones</p>
       </div>
     </section>
 
-    <section id="sobre-mi" class="about">
-      <h2>Sobre mí</h2>
-      <!-- SUPUESTO: texto de ejemplo, reemplázalo por tu biografía -->
-      <p>Aquí va una breve biografía: dónde vives, qué haces, qué te interesa explorar con tu trabajo y cómo llegaste a él.</p>
-      <p>Puedes añadir exposiciones, premios o proyectos destacados.</p>
+    <section id="obra" class="band">
+      <div class="head">
+        <h2>Obra</h2>
+        <div class="arrows">
+          <button id="prev" aria-label="Proyecto anterior">←</button>
+          <button id="next" aria-label="Proyecto siguiente">→</button>
+        </div>
+      </div>
+      <div class="strip" id="strip" tabindex="0" aria-label="Proyectos"></div>
+      <p class="note">Proyectos de ejemplo: se reemplazan por los tuyos.</p>
     </section>
 
-    <section id="contacto" class="contact">
-      <h2>Contacto</h2>
-      <p>¿Encargos, colaboraciones o exposiciones? Escríbeme.</p>
-      <!-- SUPUESTO: reemplaza los enlaces por tus datos reales -->
-      <ul class="links">
-        <li><a href="mailto:tu-correo@ejemplo.com">Correo</a></li>
-        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-      </ul>
+    <section id="escuchar" class="band alt">
+      <div class="listen">
+        <div>
+          <h2>Escuchar</h2>
+          <p>Un fragmento distinto cada vez que entras. Pulsa reproducir para escuchar la pieza de hoy.</p>
+          <button id="play" class="play" aria-pressed="false">▶ reproducir</button>
+          <p class="meta" id="piece">pieza --</p>
+        </div>
+        <canvas id="scope" aria-hidden="true"></canvas>
+      </div>
+      <p class="note">Por ahora el sonido se genera en el navegador; aquí irán tus grabaciones.</p>
+    </section>
+
+    <section id="agenda" class="band">
+      <h2>Agenda</h2>
+      <ol class="log" id="log"></ol>
+      <p class="note">Fechas de ejemplo.</p>
+    </section>
+
+    <section id="sobre-mi" class="band alt">
+      <h2>Sobre mí</h2>
+      <div class="bio">
+        <p>Breve biografía: de dónde eres, con qué materiales trabajas, qué preguntas te mueven y dónde has mostrado tu trabajo.</p>
+        <p>Un segundo párrafo para formación, residencias, premios o colectivos con los que colaboras.</p>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Fedor Cambiazo</p>
+  <footer id="contacto" class="foot">
+    <h2>Contacto</h2>
+    <p class="big"><a href="mailto:hola@ejemplo.com">hola@ejemplo.com</a></p>
+    <nav class="links">
+      <a href="https://instagram.com/" target="_blank" rel="noopener">instagram</a>
+      <a href="https://soundcloud.com/" target="_blank" rel="noopener">soundcloud</a>
+      <a href="https://youtube.com/" target="_blank" rel="noopener">youtube</a>
+    </nav>
+    <p class="dim small">© <span id="year"></span> Fedor Cambiazo</p>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="main.js"></script>
 </body>
 </html>
