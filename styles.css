@@ -6,7 +6,7 @@
   --font: Archivo, system-ui, sans-serif;
 }
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--g); color: var(--k); font: 500 17px/1.6 var(--font); overflow-x: clip; }
 a { color: inherit; text-underline-offset: 3px; }
 a:hover { color: var(--o); }
@@ -18,22 +18,10 @@ b { font-weight: 700; }
 .small { font-size: 14px; margin-top: 24px; opacity: .8; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Cabecera */
-.top {
-  position: sticky; top: 0; z-index: 5;
-  display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: baseline; justify-content: space-between;
-  padding: 16px clamp(16px, 3.9vw, 48px);
-  background: var(--g);
-}
-.name { font-weight: 700; font-size: 19px; text-decoration: none; }
-.top nav { display: flex; gap: 24px; }
-.top nav a { text-decoration: none; padding: 8px 0; }
-.top nav a[aria-current=page] { font-style: italic; text-decoration: underline; }
-
 /* Portada */
 .hero {
   position: relative; overflow: hidden;
-  min-height: calc(100svh - 60px);
+  min-height: 100svh;
   display: grid; grid-template-rows: 1fr auto; gap: 40px;
   padding: 24px clamp(16px, 3.9vw, 48px) clamp(24px, 4vw, 48px);
 }
@@ -78,6 +66,7 @@ b { font-weight: 700; }
 .poster .fig { position: absolute; top: 0.48%; right: 0; height: 98.95%; width: auto; max-width: none; pointer-events: none; }
 .poster .bit { position: relative; white-space: nowrap; }
 .poster .bit li { padding: 0; text-indent: 0; }
+.back { width: min(100%, 1240px); margin: 0 auto; padding: 20px clamp(16px, 3.9vw, 48px) 32px; font-weight: 700; }
 .range { position: relative; margin: auto 0 0; font: 700 3.03cqw/1.1 var(--font); }
 
 @media (max-width: 720px) {
