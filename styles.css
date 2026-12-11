@@ -23,7 +23,7 @@ b { font-weight: 700; }
   padding: 3.22cqw 3.85cqw 3.3cqw;
   font: 500 1.75cqw/1.728 var(--font);
 }
-.poster .fig { position: absolute; top: 0.48%; right: 0; height: 98.95%; width: auto; max-width: none; pointer-events: none; }
+.poster .fig { position: absolute; top: 0.48%; right: 0; height: 98.95%; aspect-ratio: 378.55 / 833; background: var(--o); -webkit-mask: url(img/figura.svg) center / 100% 100% no-repeat; mask: url(img/figura.svg) center / 100% 100% no-repeat; pointer-events: none; }
 .poster .bit { position: relative; white-space: nowrap; list-style: none; margin: 0; padding: 0; }
 .range { position: relative; margin: auto 0 0; font: 700 3.03cqw/1.1 var(--font); }
 
