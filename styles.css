@@ -98,14 +98,12 @@ button:hover, button:focus-visible { border-color: var(--acc); color: var(--acc)
   width: min(100%, 1240px); margin: 0 auto; aspect-ratio: 595.28 / 841.89;
   display: flex; flex-direction: column;
   background: var(--g); color: var(--k);
-  padding: 4.2cqw 3.9cqw;
-  font: 500 1.95cqw/1.55 Archivo, system-ui, sans-serif;
+  padding: 3.22cqw 3.85cqw 3.3cqw;
+  font: 500 1.80cqw/1.68 Archivo, system-ui, sans-serif;
 }
 .fig { position: absolute; top: 0.48%; right: 0; height: 98.95%; width: auto; max-width: none; pointer-events: none; }
-.bit { position: relative; list-style: none; margin: 0; padding: 0; }
+.bit { position: relative; white-space: nowrap; list-style: none; margin: 0; padding: 0; }
 .bit b { font-weight: 700; }
 .bit i { font-style: italic; }
-.range { position: relative; margin: auto 0 0; font: 700 4.3cqw/1 Archivo, system-ui, sans-serif; }
-.pdf { text-align: center; font: 14px var(--mono); color: #100f0d; margin: 0; padding: 20px; }
-.pdf a { color: inherit; padding: 10px; }
+.range { position: relative; margin: auto 0 0; font: 700 3.03cqw/1.1 Archivo, system-ui, sans-serif; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
