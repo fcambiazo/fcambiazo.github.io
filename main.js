@@ -1,5 +1,5 @@
 {
-  // Datos de ejemplo: reemplázalos por tus proyectos y fechas reales.
+  // Datos de ejemplo: reemplázalos por tus proyectos reales.
   const projects = [
     { t: "Corrientes", d: "Instalación sonora · 2026", seed: 3 },
     { t: "Campo abierto", d: "Grabaciones de campo · 2026", seed: 7 },
@@ -8,13 +8,6 @@
     { t: "Eco de piedra", d: "Performance · 2024", seed: 13 },
     { t: "Archivo menor", d: "Publicación · 2024", seed: 2 },
   ];
-  const events = [
-    { date: "2027-02-14", kind: "concierto", text: "Presentación en vivo, sala por confirmar" },
-    { date: "2027-01-20", kind: "taller", text: "Taller de escucha y grabación de campo" },
-    { date: "2026-11-08", kind: "expo", text: "Muestra colectiva, galería de ejemplo" },
-    { date: "2026-09-02", kind: "residencia", text: "Residencia de creación, dos semanas" },
-  ];
-
   const probe = document.createElement("span");
   document.body.append(probe);
   const color = v => { probe.style.color = `var(${v})`; return getComputedStyle(probe).color; };
@@ -137,14 +130,6 @@
       if (still) drawScope(0);
     } catch (e) { play.textContent = "audio no disponible"; }
   });
-
-  // Agenda
-  const today = new Date(); today.setHours(0, 0, 0, 0);
-  const fmt = new Intl.DateTimeFormat("es", { day: "2-digit", month: "short", year: "numeric" });
-  document.getElementById("log").innerHTML = events.map(e => {
-    const [y, m, d] = e.date.split("-").map(Number), dt = new Date(y, m - 1, d);
-    return `<li class="${dt < today ? "past" : ""}"><time datetime="${e.date}">${fmt.format(dt)}</time><span class="k">${e.kind}</span><span>${e.text}</span></li>`;
-  }).join("");
 
   // Reloj, año y menú activo
   const clock = document.getElementById("clock");

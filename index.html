@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fedor Cambiazo</title>
-  <meta name="claude:search" content="Sitio personal de artista con estética de consola: portada con una onda generativa animada, tira horizontal de proyectos, un reproductor que genera sonido en el navegador, agenda en forma de registro y contacto. Parecido a un portafolio minimalista de arte sonoro o experimental.">
-  <meta name="description" content="Fedor Cambiazo, artista. Proyectos, sonido, agenda y contacto.">
+  <meta name="claude:search" content="Sitio personal de artista con estética de consola: portada con una onda generativa animada, tira horizontal de proyectos, un reproductor que genera sonido en el navegador, bio, contacto y una página de actividad con la bitácora de presentaciones. Parecido a un portafolio minimalista de arte sonoro o experimental.">
+  <meta name="description" content="Fedor Cambiazo, artista. Música experimental en vivo: proyectos, sonido, actividad y contacto.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
     <nav class="scroll">
       <a href="#obra">./obra</a>
       <a href="#escuchar">./escuchar</a>
-      <a href="#agenda">./agenda</a>
+      <a href="actividad.html">./actividad</a>
       <a href="#contacto">./contacto</a>
     </nav>
   </header>
@@ -27,7 +27,7 @@
       <canvas id="field" aria-hidden="true"></canvas>
       <div class="hero-text">
         <h1>Fedor Cambiazo</h1>
-        <p class="lead" id="lead">Artista. Trabajo con imagen, sonido y espacio.</p>
+        <p class="lead" id="lead">Música experimental en vivo, solo y en grupos.</p>
         <p class="status"><span class="dot"></span> <span id="clock">--:--</span> · estudio abierto a colaboraciones</p>
       </div>
     </section>
@@ -55,12 +55,6 @@
         <canvas id="scope" aria-hidden="true"></canvas>
       </div>
       <p class="note">Por ahora el sonido se genera en el navegador; aquí irán tus grabaciones.</p>
-    </section>
-
-    <section id="agenda" class="band">
-      <h2>Agenda</h2>
-      <ol class="log" id="log"></ol>
-      <p class="note">Fechas de ejemplo.</p>
     </section>
 
     <section id="sobre-mi" class="band alt">
