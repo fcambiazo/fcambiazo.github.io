@@ -15,7 +15,7 @@ b { font-weight: 700; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Actividad: afiche en HTML, siempre con la proporción del PDF (A4) */
-.pw { container-type: inline-size; width: min(100%, 1240px); margin: 0 auto; }
+.pw { container-type: inline-size; width: min(100%, calc(100vh * 595.28 / 841.89)); width: min(100%, calc(100svh * 595.28 / 841.89)); margin: 0 auto; }
 .poster {
   position: relative; overflow: hidden;
   aspect-ratio: 595.28 / 841.89;
