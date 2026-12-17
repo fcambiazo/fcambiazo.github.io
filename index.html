@@ -14,7 +14,7 @@
   <script>
   {
     // Paletas de dos colores: fondo y figura. Todas con la misma probabilidad.
-    const P = [["#39853a","#f36118"],["#3f74c4","#f5b324"],["#c8553d","#93c6e6"],["#8a9a2e","#f29bb8"],["#9479c9","#cfe04a"],["#3f9e9a","#ff7f61"],["#d8a530","#a9a3ea"],["#e98aa6","#4fae5c"],["#d9483b","#8fd9b6"]];
+    const P = [["#39853a","#f36118"],["#3f74c4","#f5b324"],["#c8553d","#93c6e6"],["#8a9a2e","#f29bb8"],["#9479c9","#cfe04a"],["#3f9e9a","#f2dca3"],["#d8a530","#a9a3ea"],["#e98aa6","#4fae5c"],["#d9483b","#8fd9b6"]];
     const m = location.hash.match(/^#paleta-(\d)$/);
     const i = m ? Math.min(+m[1], P.length - 1) : Math.floor(Math.random() * P.length);
     const r = document.documentElement.style;
